@@ -42,7 +42,7 @@ st.title("Telco Customer Churn Prediction")
 # OR update the path below.
 # ---------------------------------------------------------
 base_folder = Path(
-    r"C:\Users\admin\Desktop\Tops Technology\Machine Learning\data set\0 Projects\0 Final Projects\Project 3 - grid random search - telco\Telco_Customer_Churn.csv"
+    r"Telco_Customer_Churn.csv"
 )
 
 if not base_folder.exists():
